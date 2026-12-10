@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appora Store — متجر التطبيقات والبرمجيات</title>
+  <meta name="description" content="Appora Store - متجر مختصر وسريع لتحميل التطبيقات والبرمجيات مباشرة من مستودعات amen-apps" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- رأس المتجر الكلاسيكي -->
+  <header class="store-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-box">
+        <img src="images/logo.svg" alt="Appora Store Logo" class="brand-logo" />
+        <div>
+          <div id="storeTitle" class="brand-title ltr">Appora Store</div>
+          <div id="storeTagline" class="brand-sub">متجر التطبيقات والبرمجيات الرسمية — سريع، مباشر، ومفتوح المصدر</div>
+        </div>
+      </a>
+
+      <div class="header-links">
+        <a id="sourceRepoLink" href="https://github.com/amen-apps" target="_blank" rel="noopener" class="header-btn">
+          المستودع الرئيسي (amen-apps) ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- شريط البحث والفرز -->
+  <section class="control-bar">
+    <div class="container control-inner">
+      <div class="search-box">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="ابحث عن اسم تطبيق أو وصف..."
+          aria-label="البحث في التطبيقات"
+        />
+      </div>
+
+      <div class="store-meta">
+        <span id="appsCount" class="meta-pill">عدد التطبيقات: 0</span>
+        <select id="sortSelect" class="sort-select" aria-label="ترتيب التطبيقات">
+          <option value="updated">الترتيب: الأحدث تعديلاً</option>
+          <option value="name">الترتيب: أبجدياً (A-Z)</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- قائمة التطبيقات -->
+  <main class="container">
+    <div id="statusBanner" class="status-box">
+      جاري جلب التطبيقات والإصدارات من المستودع الرسمي (<span class="ltr">amen-apps</span>)...
+    </div>
+
+    <section id="appsGrid" class="apps-grid" aria-live="polite"></section>
+  </main>
+
+  <!-- تذييل المتجر -->
+  <footer class="store-footer">
+    <div class="container">
+      <p>
+        © <span id="footerYear">2026</span> <strong class="ltr">Appora Store</strong> (<span class="ltr">appora-store.github.io</span>) —
+        جميع التطبيقات تُجلب تلقائياً من <a href="https://github.com/amen-apps" target="_blank" rel="noopener" class="ltr">github.com/amen-apps</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
